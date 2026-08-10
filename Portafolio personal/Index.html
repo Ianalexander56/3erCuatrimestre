@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de Danza | Mi Vida en Movimiento</title>
+    
+    <!-- 1. Bootstrap 5 Framework -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- 2. Tu CSS Personalizado -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- 3. Librería Font Awesome para Íconos -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <!-- BARRA DE NAVEGACIÓN EN LA PARTE SUPERIOR (Semántica <nav>) -->
+    <nav class="navbar navbar-expand-lg fixed-top bg-white border-bottom shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-dark" href="#inicio"> IAN
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-menu nav ms-auto">
+                    <li class="nav-item"><a href="#inicio" class="nav-link">Inicio</a></li>
+                    <li class="nav-item"><a href="#sobre-mi" class="nav-link">Sobre mí</a></li>
+                    <li class="nav-item"><a href="#proyectos" class="nav-link">Proyectos</a></li>
+                    <li class="nav-item"><a href="#contactame" class="nav-link">Contáctame</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- CONTENIDO PRINCIPAL SEMÁNTICO (<main>) -->
+    <main>
+
+        <!-- 1. SECCIÓN INICIO CON FOTO ANIMADA -->
+        <section id="inicio" class="hero-section container py-5">
+            <div class="hero-content row align-items-center">
+                <div class="hero-text col-lg-6 mb-4 mb-lg-0">
+                    <span class="badge text-uppercase text-secondary">Bailarín / Maestro</span>
+                    <h1 class="display-5 fw-bold mt-2">Como la danza me ayudo a poder hablar con el <span class="gold-text">movimiento</span></h1>
+                    <p class="lead text-muted mt-3">Me llamo Ian Alexander, esta pagina se trata de mi vida en la danza, sobre como la danza me abrio muchas puertas, oportunidades, y sobre todo me a ayudado a mi mismo cuando no podia solo... por mas danza!</p>
+                    <a href="#proyectos" class="btn btn-dark btn-gold mt-2">Presentaciones</a>
+                </div>
+                
+                <!-- Contenedor de la foto con animación hover -->
+                <div class="profile-frame col-lg-6 text-center">
+                    <div class="profile-img-container mx-auto">
+                        <img src="Fotitos/4.2.jpg" alt="Foto personal de danza" class="profile-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. SECCIÓN SOBRE MÍ -->
+        <section id="sobre-mi" class="section py-5 bg-light">
+            <div class="container">
+                <h2 class="section-title fw-bold">Sobre mi vida en la danza</h2>
+                <div class="about-grid row mt-4">
+                    <div class="about-text col-lg-10">
+                        <p class="mb-3">Llevo aproximadamente mas de 11 años bailando comenze desde muy pequeño y desde el primero momento que pise un escenario jamas se me han quitado las ganas de hacer esto que me encanta hacer.</p>
+                        <p class="mb-0">Cada escenario en el que estado es como una casa para mi, porque en ese escenario puedo ser yo y que claro que me gusta bailar, y no pienso dejarlo y quiero convertir en un maestro reconocido, desde los 10 años me presente junto a mi hermana mayor en varios escenario y desde ese dia a mi me encantaba siempre las presentaciones profesionales, y desde siempre me a encantado pisar y estar arriba de los escenarios, el que mas me encanta estar siempre a sido el teatro Paula Del Toro porque quede enamorado de ese teatro... Solo sueño con algun dia seguir bailando, viajar por el mundo gracias por la danza y algun dia ser un maestro reconocido.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. SECCIÓN PROYECTOS (2 FOTOS Y 2 VIDEOS) -->
+        <section id="proyectos" class="section py-5 bg-darker">
+            <div class="container">
+                <h2 class="section-title fw-bold">Presentaciones y sesiones de fotografia</h2>
+                <p class="section-subtitle text-muted">Un par de videos y fotos</p>
+
+                <!-- SUBSECCIÓN DE FOTOGRAFÍAS -->
+                <h3 class="subsection-title mt-4 mb-3"><i class="fa-solid fa-camera"></i> Sesiones de Fotografía</h3>
+                
+                <div class="media-grid">
+                    <!-- FOTO 1 (Artículo Semántico <article>) -->
+                    <article class="media-card card border-0 shadow-sm">
+                        <div class="media-wrapper">
+                            <img src="Fotitos/fotofav.jpg" alt="Presentación de Danza Contemporánea" class="media-img card-img-top">
+                        </div>
+                        <div class="media-info card-body">
+                            <p class="card-text">Una de mis fotos favoritas de mi sesion de fotos</p>
+                        </div>
+                    </article>
+
+                    <!-- FOTO 2 (Artículo Semántico <article>) -->
+                    <article class="media-card card border-0 shadow-sm">
+                        <div class="media-wrapper">
+                            <img src="Fotitos/clasefoto.jpg" alt="Danza Clásica en Escenario" class="media-img card-img-top">
+                        </div>
+                        <div class="media-info card-body">
+                            <p class="card-text">Fotografia dando examen de pasos basicos, nombre de pasos y rutinas de hip hop</p>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- SUBSECCIÓN DE VIDEOS -->
+                <h3 class="subsection-title mt-5 mb-3"><i class="fa-solid fa-video"></i> Performance en el escenario</h3>
+                
+                <div class="media-grid">
+                    <!-- VIDEO 1 (Artículo Semántico <article>) -->
+                    <article class="media-card card border-0 shadow-sm">
+                        <div class="media-wrapper">
+                            <video controls poster="preview-video1.jpg" class="media-video card-img-top">
+                                <source src="Fotitos/videohip-hop.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                        <div class="media-info card-body">
+                            <h4 class="h5 card-title">Coregrafia donde me presente para mi graduación profesional</h4>
+                        </div>
+                    </article>
+
+                    <!-- VIDEO 2 (Artículo Semántico <article>) -->
+                    <article class="media-card card border-0 shadow-sm">
+                        <div class="media-wrapper">
+                            <video controls poster="preview-video2.jpg" class="media-video card-img-top">
+                                <source src="Fotitos/videocontempo.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                        <div class="media-info card-body">
+                            <h4 class="h5 card-title">Coregrafia contemporánea llamadas "tired"</h4>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. SECCIÓN CONTÁCTAME -->
+        <section id="contactame" class="section py-5">
+            <div class="container">
+                <h2 class="section-title fw-bold">Contáctame</h2>
+                <p class="section-subtitle text-muted">¿Interesado en coreográficos o clases?</p>
+                
+                <form class="contact-form mx-auto mt-4" id="dance-contact-form">
+                    <div class="mb-3">
+                        <input type="text" class="form-control" placeholder="Tu Nombre Completo" required>
+                    </div>
+                    <div class="mb-3">
+                        <input type="email" class="form-control" placeholder="Tu Correo Electrónico" required>
+                    </div>
+                    <div class="mb-3">
+                        <textarea class="form-control" placeholder="Escribeme si estas interesad@ en quere aprender a bailar conmigo" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-dark btn-gold w-100">Enviar Mensaje</button>
+                    <p id="form-message" class="form-message mt-3 text-success fw-bold"></p>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA SEMÁNTICO (<footer>) -->
+    <footer class="py-4 text-center border-top bg-white">
+        <p class="mb-0 text-muted">&copy; La danza es un arte y disiplina valiosa - Ian Alexander Zuñiga Leyva</p>
+    </footer>
+
+    <!-- Bootstrap 5 JavaScript Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Tu Script de interacción -->
+    <script src="script.js"></script>
+</body>
+</html>
